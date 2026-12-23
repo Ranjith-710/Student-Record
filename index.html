@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Records | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container navbar">
+        <h2 class="logo">Student<span>Records</span></h2>
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <div>
+            <p class="eyebrow">STUDENT MANAGEMENT SYSTEM</p>
+            <h1>Manage Student Records Easily</h1>
+            <p>Organize student information and courses in one simple place.</p>
+        </div>
+        <div class="hero-icon">🎓</div>
+    </section>
+
+    <section class="stats">
+        <div class="stat-card">
+            <p>Total Students</p>
+            <h2 id="totalStudents">0</h2>
+        </div>
+        <div class="stat-card">
+            <p>Total Courses</p>
+            <h2 id="totalCourses">0</h2>
+        </div>
+    </section>
+
+    <section class="content-grid">
+
+        <div class="card">
+            <h2>Add New Student</h2>
+            <p class="muted">Enter the student's details below.</p>
+
+            <form id="studentForm">
+                <label for="studentName">Student Name</label>
+                <input type="text" id="studentName"
+                       placeholder="Enter student name" required>
+
+                <label for="studentEmail">Email Address</label>
+                <input type="email" id="studentEmail"
+                       placeholder="Enter email" required>
+
+                <label for="studentDepartment">Department</label>
+                <select id="studentDepartment" required>
+                    <option value="">Select Department</option>
+                    <option value="Computer Science">Computer Science</option>
+                    <option value="Information Technology">Information Technology</option>
+                    <option value="Electronics">Electronics</option>
+                    <option value="Mechanical">Mechanical</option>
+                    <option value="Civil">Civil</option>
+                </select>
+
+                <button type="submit">Add Student</button>
+            </form>
+        </div>
+
+        <div class="card">
+            <h2>Add New Course</h2>
+            <p class="muted">Create a new course.</p>
+
+            <form id="courseForm">
+                <label for="courseName">Course Name</label>
+                <input type="text" id="courseName"
+                       placeholder="Enter course name" required>
+
+                <label for="courseCode">Course Code</label>
+                <input type="text" id="courseCode"
+                       placeholder="Example: CS101" required>
+
+                <label for="courseDuration">Duration</label>
+                <select id="courseDuration" required>
+                    <option value="">Select Duration</option>
+                    <option value="3 Months">3 Months</option>
+                    <option value="6 Months">6 Months</option>
+                    <option value="1 Year">1 Year</option>
+                </select>
+
+                <button type="submit">Add Course</button>
+            </form>
+        </div>
+
+    </section>
+
+    <section class="card records">
+        <div class="section-heading">
+            <div>
+                <h2>Student Records</h2>
+                <p class="muted">All registered students.</p>
+            </div>
+        </div>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Department</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="studentTable">
+                    <tr>
+                        <td colspan="5">No student records found.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="card records">
+        <h2>Available Courses</h2>
+        <div id="courseList" class="course-list">
+            <p class="muted">No courses added yet.</p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Student Records Management System</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
